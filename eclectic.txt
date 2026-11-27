@@ -6,27 +6,22 @@
 0.cloudlinux.pool.ntp.org
 0.pool.ntp.org
 0xerr0r.github.io
-1.almalinux.pool.ntp.org
 1.cloudlinux.pool.ntp.org
 1.fedora.pool.ntp.org
 1.freebsd.pool.ntp.org
 1.pool.ntp.org
-2.almalinux.pool.ntp.org
 2.cloudlinux.pool.ntp.org
 2.fedora.pool.ntp.org
 2.freebsd.pool.ntp.org
 2.pool.ntp.org
-3.almalinux.pool.ntp.org
 3.cloudlinux.pool.ntp.org
 3.fedora.pool.ntp.org
 3.freebsd.pool.ntp.org
 3.pool.ntp.org
-4cum.org
 a53a9a7f069fd1b6c.dualstack.awsglobalaccelerator.com
 ac88393aca5853df7.dualstack.awsglobalaccelerator.com
 account.proton.me
 accounts.youtube.com
-adaway.org
 aka.ms
 almatamagotchi.com
 amp-api-edge.apps.apple.com
@@ -82,6 +77,7 @@ copr.fedorainfracloud.org
 craigai.com
 d3ag4hukkh62yn.cloudfront.net
 dangerous.domains
+delta.com
 discourse.pi-hole.net
 displaycatalog.mp.microsoft.com
 dl.cenk.app
@@ -135,6 +131,7 @@ hosts.tweedge.net
 hunt.io
 icanhazip.com
 identity.doordash.com
+linux.oracle.com
 illumos.org
 imasdk.googleapis.com
 inv.nadeko.net
@@ -150,7 +147,6 @@ jsfiddle.net
 kadantiscam.netlify.app
 kevinmarx.org
 kushari.org
-lacchabot.github.io
 local.oisd.nl
 mail-api.proton.me
 mail.proton.me
@@ -216,7 +212,6 @@ share.google
 sharethis.com
 shavian.info
 shorturl.at
-show.almatamagotchi.com
 siberkapan.org
 siglum.org
 skinnybob.info
@@ -270,7 +265,6 @@ www.almatamagotchi.com
 www.cnnic.cn
 www.giphy.com
 www.gmktec.com
-www.kevinmarx.org
 www.netlify.app
 www.phoronix.net
 www.sekuripy.hr
